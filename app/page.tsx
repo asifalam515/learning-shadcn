@@ -1,11 +1,10 @@
-import Subscriber from "@/components/Subscriber"
-import SubscriptionForm from "@/components/SubscriptionForm"
+import LoginForm from "@/components/forms/LoginForm"
 
 export default function Page() {
   return (
-    <div className="flex flex-col justify-around p-4 md:flex-row">
-      <SubscriptionForm></SubscriptionForm>
-      <Subscriber></Subscriber>
+    <div>
+      <h1>We are going to learn React Hook Form</h1>
+      <LoginForm></LoginForm>
     </div>
   )
 }
